@@ -25,6 +25,9 @@
 
 .header {
     background: #b2d6ff;
+    height: auto;
+    justify-content: inherit;
+    align-items: inherit;
 
 }
 
@@ -40,12 +43,29 @@
 .feature-1 {
     background-color: #f5cf8e;
 }
+
 .feature-2 {
     background-color: #f09a9d;
 }
+
 .feature-3 {
     background-color: #c8c6fa;
 }
+
+.illustration {
+    width: 100%;
+}
+
+.illustration img {
+  width: 100%;
+  display: block;
+}
+
+.photo img {
+  width: 100%;
+  display: block;
+}
+
 
 /* Mobile style */
 @media only screen and (max-width: 400px) {
